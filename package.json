@@ -1,0 +1,7 @@
+{
+  "name": "modvault",
+  "version": "1.0.0",
+  "description": "Version control for game files. Runs fully in the browser.",
+  "scripts": { "test": "node --test tests/core.test.js tests/formats.test.js" },
+  "license": "MIT"
+}
